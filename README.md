@@ -16,7 +16,7 @@ GNGA.WEB3 Protocol is a decentralized, sovereign value ecosystem designed to cap
 
 Multi-network reserve holding the protocol's backing assets (tokenized Gold, Layer 1/2 infrastructure; RWAs and tokenized equities planned for later phases). Outflows are restricted by code to two destinations: acquiring more backing assets, or buyback-and-burn of $GNGA.
 
-Repository: [`gngaweb3/the-vault`](https://github.com/gngaweb3/the-vault) — on-chain monitoring and historical snapshot infrastructure for The Vault.
+Repository: [`gngaweb3/the-vault`](https://github.com/gngaweb3/the-vault) on-chain monitoring and historical snapshot infrastructure for The Vault.
 
 ## The Four Engines
 
