@@ -72,8 +72,8 @@ Development phase, completed infrastructure, and pending milestones: [Live Roadm
 |---|---|
 | [Audit Framework](https://gnga.tech/audit) | Sealed, on-chain history of protocol events (Hedera) |
 | [Document Seals](https://gnga.tech/document-seals) | Cryptographic integrity of official documents |
-| [Treasury Policy](https://gnga.tech/treasury-policy) | Rules governing Vault inflows/outflows |
-| [Onchain Registry](https://gnga.tech/onchain-registry) | Index of Safe addresses and contracts referenced across repositories |
+| [Treasury Policy](https://gnga.tech/treasurypolicy) | Rules governing Vault inflows/outflows |
+| [Onchain Registry](https://gnga.tech/transparencypage) | Index of Safe addresses and contracts referenced across repositories |
 | [Hedera Topic `0.0.10603515`](https://hashscan.io/mainnet/topic/0.0.10603515) | Raw audit event ledger (HashScan) |
 
 ## Security
